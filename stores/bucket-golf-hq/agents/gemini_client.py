@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Shared helper for the Bucket Golf HQ agent crew.
 
-- generate(): calls the Gemini API (model gemini-3.8-flash) with the key read
+- generate(): calls the Gemini API (model gemini-3.5-flash-lite) with the key read
   from the GEMINI_API_KEY environment variable. The key is never hardcoded.
 - today_et(): current date in America/New_York, used for output filenames.
 - PRODUCTS / product_for_month(): the product catalog and seasonal mapping
@@ -14,7 +14,7 @@ import urllib.error
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-MODEL = "gemini-3.8-flash"
+MODEL = "gemini-3.5-flash-lite"
 API_URL = (
     "https://generativelanguage.googleapis.com/v1beta/models/"
     f"{MODEL}:generateContent"
